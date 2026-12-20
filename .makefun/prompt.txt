@@ -1,0 +1,1 @@
+Setujui lanjut Maze Python $2.01: baca dan sesuaikan workflow makefun-submit.yml dengan CLI kit, buat file .makefun session/parent-session/prompt/config/owner/system-prompt/muse-usage, bundle, check sampai 0 gagal, git init, buat repo fastest-python-maze-solver, set secrets MAKEFUN_API_KEY dan MAKEFUN_WALLET_JSON, commit, push, GitHub Actions, submit tanpa fee
