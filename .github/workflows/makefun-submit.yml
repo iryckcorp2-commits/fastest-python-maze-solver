@@ -83,8 +83,8 @@ jobs:
             --session "$SESSION_FILE" \
             --session .makefun/session-workflow.jsonl \
             --session .makefun/session-builder.jsonl \
-            --parent-session .makefun/parent-session.jsonl \
             --parent-session .makefun/parent-session2.jsonl \
+            --parent-session .makefun/parent-session.jsonl \
             --prompt-file "$PROMPT_FILE" \
             --prompt-origin handed-off \
             --prompt-via "Leo approval handed off by parent agent to builder subagent" \
